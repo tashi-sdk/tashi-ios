@@ -1,0 +1,24 @@
+Tashi iOS SDK — third-party software
+
+Tashi.xcframework statically links the libraries below. The Swift ABI names of their modules
+are prefixed with "Tashi" at build
+time (tashi-abi.xcconfig) so they cannot clash with copies in the host app. Full license texts are in
+licenses/ and must be shipped with the SDK distribution.
+
+Library                       Version   License      Upstream
+ExyteChat (text-only fork)    iOSAppCore MIT          https://github.com/exyte/Chat
+Nuke (Nuke, NukeUI, NukeExtensions)  12.9.0   MIT          https://github.com/kean/Nuke
+Starscream                    4.0.8     Apache-2.0   https://github.com/daltoniam/Starscream
+swift-log (Logging)           1.18.0    Apache-2.0   https://github.com/apple/swift-log
+swift-http-types              1.9.0     Apache-2.0   https://github.com/apple/swift-http-types
+swift-metrics (CoreMetrics)   2.13.1    Apache-2.0   https://github.com/apple/swift-metrics
+swift-collections (OrderedCollections, InternalCollectionsUtilities)  1.7.8  Apache-2.0  https://github.com/apple/swift-collections
+DifferenceKit                 1.3.0     Apache-2.0   https://github.com/ra1028/DifferenceKit
+SwiftUI-Introspect            1.6.0     MIT          https://github.com/siteline/swiftui-introspect
+swift-identified-collections  1.1.1     MIT          https://github.com/pointfreeco/swift-identified-collections
+
+Versions are the ones resolved by the last build; the authoritative record is the Package.resolved of
+the build. First-party libraries by the same author (MIT, https://github.com/dankinsoid): swift-api-client,
+swift-analytics, swift-configs, swift-ads, swift-json, VDStore, VDFlow, VDLayout, VDTransition, VDChain,
+VDPin, VDCodable, SimpleCoders, CellsReloadable, UIKitViews, NSAttributedStringHelpers, SwiftLocalize,
+swift-inject-preview, iOSAppCore.
